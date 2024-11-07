@@ -3,7 +3,6 @@
 ------------
 
 ### Cobalt
-`Cobalt is the key to this, being used in most recipes.`
 
 - Cobalt Chunks
 
