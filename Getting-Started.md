@@ -25,3 +25,29 @@
 - Refined Cobalt
 
 ![Screenshot 2024-11-07 191518](https://github.com/user-attachments/assets/6206c49a-3cfa-4840-aaab-1741d93d5d06)
+
+---------
+
+### Magnet
+
+![Screenshot 2024-11-07 194703](https://github.com/user-attachments/assets/372f3464-17a2-4386-9210-53a27be1af37)
+
+---------
+
+### Hydrogen Gas Actuator
+
+![Screenshot 2024-11-07 194735](https://github.com/user-attachments/assets/3d625fbb-4c65-4179-8962-9d754db909eb)
+
+---------
+
+### Circuit:
+
+- Cpu
+
+![Screenshot 2024-11-07 194827](https://github.com/user-attachments/assets/39d50d77-58c3-4b7f-983a-3a8205f27b5e)
+
+- Upgrade
+
+![Screenshot 2024-11-07 194902](https://github.com/user-attachments/assets/dd9738ea-3e49-4d98-9a05-fe31410ef2a5)
+
+---------
