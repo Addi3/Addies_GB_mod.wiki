@@ -50,3 +50,15 @@
 ![Screenshot 2024-11-07 194902](https://github.com/user-attachments/assets/dd9738ea-3e49-4d98-9a05-fe31410ef2a5)
 
 ---------
+
+### Power Distributer
+
+![Screenshot 2024-11-07 201055](https://github.com/user-attachments/assets/b6fb85ea-f104-48a1-a73a-f0f0f627c75f)
+
+---------
+
+### Cobalt Fuel Rod
+
+![Screenshot 2024-11-07 201130](https://github.com/user-attachments/assets/5eb5972b-fd8a-40b5-9dd1-d1cd4e5b35a6)
+
+---------
