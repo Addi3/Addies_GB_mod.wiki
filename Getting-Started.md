@@ -3,11 +3,13 @@
 ------------
 
 ### Cobalt
-- Cobalt is the key to this, being used in most recipes.
+`Cobalt is the key to this, being used in most recipes.`
 
-- ### Blocks:
+- Blocks:
 
-Cobalt Chunks. These are found in basalt deltas between y= 8-64.
+Cobalt Chunks
+
+`These are found in basalt deltas between y= 8-64.`
 
 Block Of Cobalt
 
@@ -16,5 +18,9 @@ Block Of Cobalt
 
 Cobalt Ingot
 
+
 Cobalt Nuggets
+
+
 Refined Cobalt
+
