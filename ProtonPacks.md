@@ -4,6 +4,8 @@
 
 ### MK1
 
+`Being the first mark, it is the weakest of the three. Meaning a shorter stream that doesn't last that long`
+
 ![proton_mk1](https://github.com/user-attachments/assets/c75b8a5c-5236-425f-8aa0-c5bdcaa1af63)
 
 - Recipe
