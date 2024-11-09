@@ -1,5 +1,6 @@
 `Here is all the proton packs in the mod and some info on them`
 
+- Press K `By Default` to activate the proton packs
 --------------- 
 
 ### MK1
