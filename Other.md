@@ -9,3 +9,21 @@
 - Recipe
 
 ![Screenshot 2024-11-09 195743](https://github.com/user-attachments/assets/82790613-7acf-475f-bbc4-c348f82c0a70)
+
+
+### Containment Unit
+
+Right click to open the unit, the right click with a ghost trap to store the 'ghost'
+
+![containment_unit](https://github.com/user-attachments/assets/56674514-16d5-4dd3-b440-2804b3a96014)
+
+- Recipe
+
+
+
+### Trap Cartridge
+
+![ghost_trap_cartridge](https://github.com/user-attachments/assets/d1b06440-7f29-4344-9ff9-8a3ce19c561d)
+
+- Recipe
+
