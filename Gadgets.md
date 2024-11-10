@@ -13,3 +13,5 @@ When a ghost is near-by, activated the trap (by right clicking) and it will capt
 - Recipe
 
 ![Screenshot 2024-11-09 195117](https://github.com/user-attachments/assets/0f5db6bb-cdf6-40fb-9ea4-abeebb42d9fe)
+
+![Screenshot 2024-11-10 192811](https://github.com/user-attachments/assets/26d0c75e-6469-4619-8c17-494bc9e787c9)
